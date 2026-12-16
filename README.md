@@ -8,7 +8,7 @@
 - 🔬 Postdoctoral Researcher at Departement of Mathematics and Computer Science, Chulalongkorn University
 - 🔬 Visiting Researcher at Faculty of Information Technology, University of Jyväskylä (2027)
 - 💡 My research interest focus on tabular AI models, synthetic data, AI in biology and healthcare
-- 🚀 Building a Tabular AI Models soon!
+- ✨ Building a Tabular AI [NeuroTabs](https://neurotabs.github.io)
 
 📫 **Reach Me**
 - 💼 [LinkedIn](https://www.linkedin.com/in/mahayasa-adiputra-b3796423a/)
